@@ -1,0 +1,28 @@
+RAG-IQA Exhaustive KRR — Summary
+================================================================================
+Combos     : 22,550
+Reps       : 100
+Sweep time : 39.9 min
+
+BEST OVERALL:
+  alpha=0.55 K=46 lam=0.001593
+  SROCC=0.9379 (at 40 reps)
+  DeepFL-IQA: 0.936
+  Difference: +0.0019
+
+Best config full trajectory:
+  alpha=0.55 K=46 lam=0.001593
+   10 reps: 0.9320
+   20 reps: 0.9365
+   30 reps: 0.9377
+   40 reps: 0.9379
+   50 reps: 0.9368
+  100 reps: 0.9358
+
+Best config at each checkpoint:
+   10 reps: SROCC=0.9330 alpha=0.75 K=48 lam=0.002962
+   20 reps: SROCC=0.9374 alpha=0.45 K=24 lam=0.001593
+   30 reps: SROCC=0.9378 alpha=0.50 K=18 lam=0.001860
+   40 reps: SROCC=0.9379 alpha=0.55 K=46 lam=0.001593
+   50 reps: SROCC=0.9375 alpha=0.45 K=29 lam=0.001168
+  100 reps: SROCC=0.9369 alpha=0.45 K=27 lam=0.001000

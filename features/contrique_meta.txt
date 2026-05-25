@@ -1,0 +1,5 @@
+PCA dim: 512
+Explained variance: 96.98%
+whiten: False
+post-PCA norm: L2
+fit on: train only
